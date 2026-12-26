@@ -21,19 +21,15 @@ import numpy as np
 # token_provider = get_bearer_token_provider(DefaultAzureCredential(), "https://cognitiveservices.azure.com/.default")
 
 # API info needed to call on OpenAI model
-# azureopenai.api_key = 'REDACTED'
-# azureopenai.api_base = 'https://your-resource.openai.azure.com/'
-# azureopenai.api_type = 'azure'
-# azureopenai.api_version = '2023-12-01-preview'
 deployment_name = "item-recommender-main"
 
 client = azureopenai(
     # https://learn.microsoft.com/en-us/azure/ai-services/openai/reference#rest-api-versioning
     api_version="2023-12-01-preview",
     # https://learn.microsoft.com/en-us/azure/cognitive-services/openai/how-to/create-resource?pivots=web-portal#create-a-resource
-    azure_endpoint="https://your-resource.openai.azure.com/",
+    azure_endpoint=os.environ["AZURE_OPENAI_ENDPOINT"],
     # azure_ad_token_provider=token_provider,
-    api_key="REDACTED",
+    api_key=os.environ["AZURE_OPENAI_API_KEY"],
 )
 
 
