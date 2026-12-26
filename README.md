@@ -1,6 +1,6 @@
 # Azure OpenAI Item Recommender Prototype
 
-An early prototype of a Streamlit app that fills in missing product attributes with a GPT model on Azure OpenAI. The later version is `AI_Recommender`.
+An early prototype of a Streamlit app that fills in missing product attributes with a GPT model on Azure OpenAI. The later, working version is [AI_Recommender](https://github.com/mdnorris/AI_Recommender).
 
 ## How it works
 
